@@ -1,0 +1,15 @@
+scandir
+tqdm
+pillow
+imagehash
+opencv-python
+numpy
+scikit-learn
+pymupdf
+python-docx
+send2trash
+pyinstaller
+librosa
+pydub
+soundfile
+exit
